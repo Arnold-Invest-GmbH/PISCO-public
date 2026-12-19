@@ -104,6 +104,17 @@ not establish bitwise equality across processor architectures or library builds.
 The original full-run environment is included in the data. The complete matrix
 has not been rerun inside the bundled runtime.
 
+## Licences
+
+The MIT licence in `LICENSE` covers the source code and the other project files
+in this repository, with one exception: the manuscript. `PISCO_en.pdf` and the
+manuscript PDF offered as a release download are the accepted author manuscript
+of an article accepted for publication in *Engineering Applications of
+Artificial Intelligence*
+([doi:10.1016/j.engappai.2026.116997](https://doi.org/10.1016/j.engappai.2026.116997)).
+The manuscript is not covered by the MIT licence. It is made available under the
+[CC BY-NC-ND 4.0 licence](https://creativecommons.org/licenses/by-nc-nd/4.0/).
+
 ## Maintainer build
 
 See `portable/README.md` for the pinned build recipe and
