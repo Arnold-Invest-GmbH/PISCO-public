@@ -1,13 +1,14 @@
 # PISCO paper reproduction
 
-The repository contains the current manuscript, numerical source, dependency
-locks, desktop interface and verification tools. The current dataset is supplied
+The repository contains the numerical source, dependency locks, desktop
+interface and verification tools for reproducing the article
+[Physics-informed surrogate-critic optimisation](https://doi.org/10.1016/j.engappai.2026.116997). The current dataset is supplied
 with every downloadable application and separately as
 [PISCO-results.zip](https://github.com/Arnold-Invest-GmbH/PISCO-public/releases/download/r2-2026-11-16/PISCO-results.zip).
 
-The 16 November 2026 release synchronises the clean manuscript and the editable
-templates for Figures 2 and 3. Numerical solver sources and saved measurements
-retain their original hashes. The clean manuscript is also a separate release download.
+The 16 November 2026 release synchronises the editable templates for Figures 2
+and 3. Numerical solver sources and saved measurements retain their original
+hashes. The manuscript is no longer offered for download from this repository.
 
 ## Start
 
@@ -72,7 +73,7 @@ The same solver-class and central-driver structure is used by the application.
 
 ## Scientific data and source
 
-`PISCO_en.pdf` is the current manuscript. `code/solvers.py` implements the
+The published article is available via its [DOI](https://doi.org/10.1016/j.engappai.2026.116997). `code/solvers.py` implements the
 solvers; `code/reproduce_all.py --all` produces the complete experiment matrix
 and its documentation. These are the exact numerical sources used for the
 saved run; their SHA-256 values are recorded in `release.json` and the dataset.
@@ -107,13 +108,9 @@ has not been rerun inside the bundled runtime.
 ## Licences
 
 The MIT licence in `LICENSE` covers the source code and the other project files
-in this repository, with one exception: the manuscript. `PISCO_en.pdf` and the
-manuscript PDF offered as a release download are the accepted author manuscript
-of an article accepted for publication in *Engineering Applications of
-Artificial Intelligence*
-([doi:10.1016/j.engappai.2026.116997](https://doi.org/10.1016/j.engappai.2026.116997)).
-The manuscript is not covered by the MIT licence. It is made available under the
-[CC BY-NC-ND 4.0 licence](https://creativecommons.org/licenses/by-nc-nd/4.0/).
+in this repository. It does not cover the article or its accepted manuscript.
+The article is published in *Engineering Applications of Artificial
+Intelligence* ([doi:10.1016/j.engappai.2026.116997](https://doi.org/10.1016/j.engappai.2026.116997)).
 
 ## Maintainer build
 
